@@ -9,6 +9,8 @@ import streamlit as st
 from components.theme import apply_theme, page_banner, NAVY_900, TEAL_500
 from components.api_client import api_post, API_BASE_URL
 
+import utils.transport
+import utils.session
 st.set_page_config(
     page_title="Student Management System",
     page_icon="🎓",

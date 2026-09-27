@@ -10,6 +10,8 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from database import health_check
 from routes import (
+import utils.transport
+import utils.session
     auth_routes,
     student_routes,
     faculty_routes,
